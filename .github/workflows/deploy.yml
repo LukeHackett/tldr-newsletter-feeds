@@ -5,7 +5,7 @@ on:
     branches:
       - main
   schedule:
-    - cron: "0 8 * * *"
+    - cron: "0 */4 * * *"
   workflow_dispatch: # allow manual runs from the Actions tab
 
 permissions:
